@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # AI News Auto-Blogger & Email Automation
 
 A Streamlit app that fetches the latest AI news with SerpAPI, uses Groq LLM through LangChain to generate a blog article and email newsletter, then sends the email through SMTP.
